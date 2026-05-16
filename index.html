@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pocha Salón y Spa | Belleza Exquisita en San Miguel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --oro-oscuro: #B8860B;
+            --oro-viejo: #D4A017;
+            --oro-claro: #F4C430;
+            --champagne: #F7E7CE;
+            --marron-rico: #3D2817;
+            --marron-medio: #5C4033;
+            --marron-claro: #8B6914;
+            --crema: #FAF0E6;
+            --blanco-perla: #FFFAF0;
+            --negro-suave: #1C1C1C;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--crema);
+            color: var(--marron-rico);
+            overflow-x: hidden;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+
+        /* Navegación Elegante */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: linear-gradient(180deg, rgba(28,28,28,0.95) 0%, rgba(28,28,28,0.85) 100%);
+            backdrop-filter: blur(20px);
+            padding: 25px 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(212,160,23,0.3);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 60px;
+        }
+
+        .logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--oro-viejo);
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            text-shadow: 0 2px 10px rgba(212,160,23,0.3);
+        }
+
+        .logo span {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.2rem;
+            color: var(--champagne);
+            text-transform: capitalize;
+            letter-spacing: 2px;
+            display: block;
+            margin-top: -5px;
+            font-weight: 400;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 50px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--champagne);
+            text-decoration: none;
+            font-weight: 400;
+            font-size: 1.15rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            transition: all 0.4s ease;
+            position: relative;
+            padding-bottom: 8px;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 1px;
+            background: var(--oro-viejo);
+            transition: width 0.4s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--oro-viejo);
+            letter-spacing: 4px;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Exquisito */
+        .hero {
+            margin-top: 100px;
+            height: 100vh;
+            background: linear-gradient(rgba(28,28,28,0.5), rgba(28,28,28,0.7)), 
+                        url('https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            right: 20px;
+            bottom: 20px;
+            border: 1px solid rgba(212,160,23,0.3);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            color: var(--blanco-perla);
+            z-index: 2;
+            max-width: 900px;
+            padding: 0 40px;
+        }
+
+        .hero-badge {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-weight: 300;
+            font-size: 1.3rem;
+            color: var(--oro-claro);
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            display: block;
+            position: relative;
+        }
+
+        .hero-badge::before,
+        .hero-badge::after {
+            content: '✦';
+            margin: 0 20px;
+            color: var(--oro-viejo);
+            font-size: 0.8rem;
+            vertical-align: middle;
+        }
+
+        .hero h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 5.5rem;
+            font-weight: 400;
+            letter-spacing: 12px;
+            text-transform: uppercase;
+            color: var(--blanco-perla);
+            margin-bottom: 15px;
+            line-height: 1.1;
+            text-shadow: 2px 2px 20px rgba(0,0,0,0.5);
+        }
+
+        .hero-subtitle {
+            font-family: 'Great Vibes', cursive;
+            font-size: 4rem;
+            color: var(--oro-viejo);
+            margin-bottom: 30px;
+            font-weight: 400;
+            letter-spacing: 3px;
+        }
+
+        .hero-divider {
+            width: 150px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--oro-viejo), transparent);
+            margin: 30px auto;
+        }
+
+        .hero p {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 300;
+            font-style: italic;
+            margin-bottom: 50px;
+            letter-spacing: 2px;
+            color: var(--champagne);
+        }
+
+        .btn-hero {
+            display: inline-block;
+            font-family: 'Cinzel', serif;
+            font-size: 1rem;
+            font-weight: 500;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--oro-viejo);
+            background: transparent;
+            padding: 20px 60px;
+            border: 1px solid var(--oro-viejo);
+            text-decoration: none;
+            transition: all 0.5s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: var(--oro-viejo);
+            transition: left 0.5s ease;
+            z-index: -1;
+        }
+
+        .btn-hero:hover {
+            color: var(--marron-rico);
+            letter-spacing: 6px;
+        }
+
+        .btn-hero:hover::before {
+            left: 0;
+        }
+
+        /* Estadísticas Sofisticadas */
+        .stats {
+            background: linear-gradient(135deg, var(--marron-rico) 0%, var(--marron-medio) 100%);
+            padding: 80px 0;
+            position: relative;
+        }
+
+        .stats::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--oro-viejo), transparent);
+        }
+
+        .stats-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 60px;
+            text-align: center;
+            padding: 0 40px;
+        }
+
+        .stat-item h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 4rem;
+            font-weight: 400;
+            color: var(--oro-viejo);
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+
+        .stat-item p {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--champagne);
+            font-weight: 300;
+        }
+
+        .stat-divider {
+            width: 1px;
+            height: 80px;
+            background: linear-gradient(to bottom, transparent, var(--oro-viejo), transparent);
+            margin: 0 auto;
+        }
+
+        /* Servicios con Elegancia */
+        .services {
+            padding: 120px 40px;
+            max-width: 1400px;
+            margin: 0 auto;
+            background: var(--blanco-perla);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .section-header h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 3rem;
+            color: var(--marron-rico);
+            margin-bottom: 20px;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            font-weight: 400;
+        }
+
+        .section-header .subtitle {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.5rem;
+            color: var(--oro-viejo);
+            margin-bottom: 25px;
+        }
+
+        .section-header .divider {
+            width: 200px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--oro-viejo), transparent);
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 50px;
+        }
+
+        .service-card {
+            background: var(--blanco-perla);
+            border: 1px solid rgba(184,134,11,0.2);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.5s ease;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            right: 10px;
+            bottom: 10px;
+            border: 1px solid rgba(184,134,11,0.3);
+            pointer-events: none;
+            z-index: 2;
+            transition: all 0.5s ease;
+        }
+
+        .service-card:hover::before {
+            top: 15px;
+            left: 15px;
+            right: 15px;
+            bottom: 15px;
+            border-color: var(--oro-viejo);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+        }
+
+        .service-img {
+            height: 350px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .service-img::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 150px;
+            background: linear-gradient(to top, var(--blanco-perla), transparent);
+        }
+
+        .service-content {
+            padding: 40px;
+            text-align: center;
+            position: relative;
+        }
+
+        .service-content h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            color: var(--marron-rico);
+            margin-bottom: 20px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+
+        .service-content p {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.2rem;
+            color: var(--marron-medio);
+            line-height: 1.8;
+            margin-bottom: 30px;
+            font-weight: 400;
+            font-style: italic;
+        }
+
+        .service-price {
+            font-family: 'Cinzel', serif;
+            font-size: 1rem;
+            color: var(--oro-viejo);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            border-top: 1px solid rgba(184,134,11,0.3);
+            border-bottom: 1px solid rgba(184,134,11,0.3);
+            padding: 15px 30px;
+            display: inline-block;
+        }
+
+        /* Testimonios de Lujo */
+        .testimonials {
+            background: linear-gradient(135deg, var(--negro-suave) 0%, var(--marron-rico) 100%);
+            padding: 120px 40px;
+            position: relative;
+        }
+
+        .testimonials::before {
+            content: '“';
+            position: absolute;
+            top: 60px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 15rem;
+            color: rgba(212,160,23,0.1);
+            line-height: 1;
+        }
+
+        .testimonials-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .testimonials .section-header h2 {
+            color: var(--champagne);
+        }
+
+        .testimonials .section-header .subtitle {
+            color: var(--oro-viejo);
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 50px;
+            margin-top: 60px;
+        }
+
+        .testimonial-card {
+            background: rgba(255,255,255,0.03);
+            backdrop-filter: blur(10px);
+            padding: 50px 40px;
+            border: 1px solid rgba(212,160,23,0.2);
+            text-align: center;
+            position: relative;
+            transition: all 0.4s ease;
+        }
+
+        .testimonial-card:hover {
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(212,160,23,0.4);
+            transform: translateY(-5px);
+        }
+
+        .testimonial-card::before {
+            content: '“';
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 4rem;
+            color: var(--oro-viejo);
+            line-height: 1;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .stars {
+            color: var(--oro-viejo);
+            font-size: 1.3rem;
+            letter-spacing: 5px;
+            margin-bottom: 25px;
+        }
+
+        .testimonial-card p {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.25rem;
+            font-style: italic;
+            line-height: 1.9;
+            color: var(--champagne);
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .testimonial-card .author {
+            font-family: 'Cinzel', serif;
+            font-size: 1rem;
+            color: var(--oro-viejo);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+
+        .testimonial-card .author::before {
+            content: '— ';
+        }
+
+        /* Ubicación Elegante */
+        .location {
+            padding: 120px 40px;
+            max-width: 1400px;
+            margin: 0 auto;
+            background: var(--crema);
+        }
+
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .location-info h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.5rem;
+            color: var(--marron-rico);
+            margin-bottom: 50px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            font-weight: 400;
+        }
+
+        .location-detail {
+            display: flex;
+            align-items: flex-start;
+            gap: 25px;
+            margin-bottom: 35px;
+            padding-bottom: 35px;
+            border-bottom: 1px solid rgba(184,134,11,0.2);
+        }
+
+        .location-detail:last-of-type {
+            border-bottom: none;
+        }
+
+        .location-icon {
+            width: 60px;
+            height: 60px;
+            background: transparent;
+            border: 1px solid var(--oro-viejo);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--oro-viejo);
+            font-size: 1.5rem;
+            flex-shrink: 0;
+            transition: all 0.4s ease;
+        }
+
+        .location-detail:hover .location-icon {
+            background: var(--oro-viejo);
+            color: var(--blanco-perla);
+        }
+
+        .location-detail h4 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.1rem;
+            color: var(--marron-rico);
+            margin-bottom: 8px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+
+        .location-detail p {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.2rem;
+            color: var(--marron-medio);
+            line-height: 1.7;
+            font-weight: 400;
+        }
+
+        .map-container {
+            border: 1px solid rgba(184,134,11,0.3);
+            padding: 15px;
+            background: var(--blanco-perla);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+            filter: grayscale(20%) sepia(10%);
+        }
+
+        /* Footer Sofisticado */
+        footer {
+            background: var(--negro-suave);
+            color: var(--champagne);
+            padding: 80px 40px 40px;
+            text-align: center;
+            border-top: 1px solid rgba(184,134,11,0.3);
+        }
+
+        .footer-logo {
+            font-family: 'Cinzel', serif;
+            font-size: 2.5rem;
+            color: var(--oro-viejo);
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            font-weight: 400;
+        }
+
+        .footer-logo span {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2rem;
+            color: var(--champagne);
+            display: block;
+            letter-spacing: 2px;
+            text-transform: capitalize;
+            margin-top: 5px;
+        }
+
+        .footer-divider {
+            width: 100px;
+            height: 1px;
+            background: var(--oro-viejo);
+            margin: 30px auto;
+        }
+
+        .footer-contact {
+            margin-bottom: 40px;
+        }
+
+        .footer-contact p {
+            margin: 15px 0;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+        }
+
+        .footer-contact a {
+            color: var(--oro-viejo);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-contact a:hover {
+            color: var(--champagne);
+        }
+
+        .footer-social {
+            margin: 40px 0;
+        }
+
+        .footer-social a {
+            display: inline-block;
+            width: 55px;
+            height: 55px;
+            border: 1px solid var(--oro-viejo);
+            color: var(--oro-viejo);
+            border-radius: 50%;
+            line-height: 53px;
+            margin: 0 15px;
+            font-size: 1.1rem;
+            transition: all 0.4s ease;
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .footer-social a:hover {
+            background: var(--oro-viejo);
+            color: var(--negro-suave);
+            transform: translateY(-5px);
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(184,134,11,0.2);
+            padding-top: 30px;
+            margin-top: 40px;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1rem;
+            color: rgba(247,231,206,0.6);
+            letter-spacing: 2px;
+        }
+
+        /* Animaciones Suaves */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate {
+            animation: fadeInUp 1s ease forwards;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.8rem; letter-spacing: 4px; }
+            .hero-subtitle { font-size: 2.5rem; }
+            .services-grid,
+            .testimonial-grid,
+            .stats-container { grid-template-columns: 1fr; gap: 30px; }
+            .location-grid { grid-template-columns: 1fr; gap: 40px; }
+            .nav-links { display: none; }
+            .nav-container { padding: 0 20px; }
+            .logo { font-size: 1.2rem; letter-spacing: 3px; }
+            .section-header h2 { font-size: 2rem; letter-spacing: 4px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navegación -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Pocha<br><span>Salón y Spa</span></div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#testimonios">Opiniones</a></li>
+                <li><a href="#ubicacion">Ubicación</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <span class="hero-badge">Treinta y Nueve Años de Excelencia</span>
+            <h1>Pocha Salón</h1>
+            <div class="hero-subtitle">y Spa</div>
+            <div class="hero-divider"></div>
+            <p>Donde la elegancia se encuentra con la tradición, en el corazón de San Miguel</p>
+            <a href="#ubicacion" class="btn-hero">Reservar Cita</a>
+        </div>
+    </section>
+
+    <!-- Estadísticas -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <h3>39</h3>
+                <p>Años de Trayectoria</p>
+            </div>
+            <div class="stat-item">
+                <div class="stat-divider"></div>
+            </div>
+            <div class="stat-item">
+                <h3>4.7</h3>
+                <p>Estrellas de Valoración</p>
+            </div>
+            <div class="stat-item">
+                <div class="stat-divider"></div>
+            </div>
+            <div class="stat-item">
+                <h3>42+</h3>
+                <p>Clientes Satisfechos</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="services" id="servicios">
+        <div class="section-header">
+            <h2>Nuestros Servicios</h2>
+            <div class="subtitle">Experiencias Exquisitas</div>
+            <div class="divider"></div>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-img" style="background-image: url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="service-content">
+                    <h3>Corte & Peinado</h3>
+                    <p>Arte y precisión en cada tijeretada. Nuestros estilistas crean looks personalizados que realzan su belleza natural con sofisticación.</p>
+                    <span class="service-price">Desde S/ 35</span>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-img" style="background-image: url('https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="service-content">
+                    <h3>Coloración</h3>
+                    <p>Tintes de alta cosmética, mechas balayage y técnicas avanzadas para un color deslumbrante y duradero digno de una celebrity.</p>
+                    <span class="service-price">Desde S/ 80</span>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-img" style="background-image: url('https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="service-content">
+                    <h3>Spa & Bienestar</h3>
+                    <p>Manicura, pedicura, tratamientos capilares rejuvenecedores y faciales para su bienestar integral y relajación absoluta.</p>
+                    <span class="service-price">Desde S/ 45</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="testimonials" id="testimonios">
+        <div class="testimonials-container">
+            <div class="section-header">
+                <h2>Testimonios</h2>
+                <div class="subtitle">Palabras de Nuestros Clientes</div>
+                <div class="divider"></div>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>Excelente atención y profesionalismo inigualable. El ambiente es sumamente acogedor y los resultados superaron todas mis expectativas. Sin duda, volveré.</p>
+                    <div class="author">María González</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>Llevo años confiando en Pocha Salón y siempre salgo encantada. El equipo conoce perfectamente lo que cada cliente necesita para lucir espectacular.</p>
+                    <div class="author">Carmen Rodríguez</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★☆</div>
+                    <p>Magnífica atención y precios justos. El spa es verdaderamente relajante y el personal es de una amabilidad excepcional. Totalmente recomendado.</p>
+                    <div class="author">Lucía Mendoza</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ubicación -->
+    <section class="location" id="ubicacion">
+        <div class="section-header">
+            <h2>Encuéntrenos</h2>
+            <div class="subtitle">San Miguel, Lima</div>
+            <div class="divider"></div>
+        </div>
+        <div class="location-grid">
+            <div class="location-info">
+                <h3>Visítenos</h3>
+                
+                <div class="location-detail">
+                    <div class="location-icon">📍</div>
+                    <div>
+                        <h4>Dirección</h4>
+                        <p>Jr. Intisuyo 242, San Miguel 15088<br>Lima, Perú</p>
+                    </div>
+                </div>
+
+                <div class="location-detail">
+                    <div class="location-icon">📞</div>
+                    <div>
+                        <h4>Reservas</h4>
+                        <p>(01) 562-0764<br>982 110 995</p>
+                    </div>
+                </div>
+
+                <div class="location-detail">
+                    <div class="location-icon">🕒</div>
+                    <div>
+                        <h4>Horario</h4>
+                        <p>Lunes a Sábado: 9:00 — 20:00 hrs<br>Domingos: 10:00 — 16:00 hrs</p>
+                    </div>
+                </div>
+
+                <div class="location-detail">
+                    <div class="location-icon">✦</div>
+                    <div>
+                        <h4>Reputación</h4>
+                        <p>4.7 de 5 estrellas<br>Basado en 42 opiniones verificadas</p>
+                    </div>
+                </div>
+
+                <a href="https://wa.me/51982110995" class="btn-hero" style="margin-top: 20px;">Reservar por WhatsApp</a>
+            </div>
+
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.5!2d-77.08!3d-12.08!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDA0JzQ4LjAiUyA3N8KwMDQnNDguMCJX!5e0!3m2!1ses!2spe!4v1600000000000!5m2!1ses!2spe" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <div class="footer-logo">Pocha<br><span>Salón y Spa</span></div>
+        <div class="footer-divider"></div>
+        <div class="footer-contact">
+            <p>Jr. Intisuyo 242, San Miguel, Lima, Perú</p>
+            <p><a href="tel:+51982110995">982 110 995</a> &nbsp;|&nbsp; <a href="tel:015620764">(01) 562-0764</a></p>
+            <p><a href="mailto:contacto@pochasalon.com">contacto@pochasalon.com</a></p>
+        </div>
+        <div class="footer-social">
+            <a href="https://www.tiktok.com/@pocha.salon.y.spa" target="_blank">Tk</a>
+            <a href="#" target="_blank">Fb</a>
+            <a href="#" target="_blank">Ig</a>
+        </div>
+        <div class="copyright">
+            <p>© 2026 Pocha Salón y Spa. Todos los derechos reservados.</p>
+            <p style="margin-top: 10px; font-style: italic;">Treinta y nueve años de excelencia en belleza peruana</p>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Animaciones al scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card, .testimonial-card, .stat-item, .location-detail').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.8s ease';
+            observer.observe(el);
+        });
+    </script>
+
+</body>
+</html>
